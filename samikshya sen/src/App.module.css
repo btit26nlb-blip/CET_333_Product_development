@@ -1,0 +1,11 @@
+.appShell {
+  min-height: 100vh;
+  background: var(--bg-page);
+  color: var(--text-primary);
+}
+
+.loader {
+  padding: 7rem 1rem;
+  text-align: center;
+  color: var(--text-secondary);
+}

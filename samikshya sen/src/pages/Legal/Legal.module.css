@@ -1,0 +1,27 @@
+.page {
+  display: grid;
+  gap: 1.5rem;
+  padding: 1rem 0;
+}
+
+.page h1 {
+  margin: 0;
+  font-size: clamp(2rem, 3vw, 3rem);
+}
+
+.page section {
+  background: var(--bg-surface);
+  border-radius: var(--border-radius);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.page h2 {
+  margin: 0 0 0.75rem;
+}
+
+.page p {
+  margin: 0;
+  color: var(--text-secondary);
+  line-height: 1.8;
+}

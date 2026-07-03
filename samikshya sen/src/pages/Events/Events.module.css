@@ -1,0 +1,104 @@
+.page {
+  display: grid;
+  gap: 2rem;
+}
+
+.header {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.header span {
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.85rem;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: clamp(2rem, 3vw, 3rem);
+}
+
+.header p {
+  color: var(--text-secondary);
+  max-width: 44rem;
+}
+
+.grid {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.card {
+  padding: 1.5rem;
+  background: var(--bg-surface);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-sm);
+  display: grid;
+  gap: 0.75rem;
+}
+
+.card strong {
+  color: var(--accent);
+}
+
+.card h2 {
+  margin: 0;
+}
+
+.card p {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+.registerSection {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.registerSection span {
+  color: var(--accent);
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+}
+
+.registerSection h2 {
+  margin: 0.5rem 0 0;
+}
+
+.form {
+  display: grid;
+  gap: 1rem;
+  padding: 1.5rem;
+  background: var(--bg-surface);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-sm);
+}
+
+.form input,
+.form select {
+  width: 100%;
+}
+
+.form button {
+  border: none;
+  border-radius: 999px;
+  padding: 0.95rem 1.3rem;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 700;
+}
+
+.success {
+  color: var(--accent-dark);
+}
+
+@media (max-width: 900px) {
+  .registerSection {
+    grid-template-columns: 1fr;
+  }
+}

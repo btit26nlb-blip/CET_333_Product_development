@@ -1,0 +1,150 @@
+.page {
+  display: grid;
+  gap: 2.5rem;
+}
+
+.hero {
+  padding: 2rem 0;
+}
+
+.hero span {
+  display: block;
+  color: var(--accent);
+  margin-bottom: 0.7rem;
+  font-size: 0.9rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 3vw, 3.2rem);
+  margin: 0 0 1rem;
+}
+
+.hero p {
+  max-width: 42rem;
+  line-height: 1.8;
+  color: var(--text-secondary);
+}
+
+.sectionBlock {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.splitGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.splitGrid h2 {
+  margin: 0 0 0.8rem;
+}
+
+.splitGrid p,
+.splitGrid ul {
+  color: var(--text-secondary);
+}
+
+.splitGrid ul {
+  display: grid;
+  gap: 0.6rem;
+  padding-left: 1rem;
+}
+
+.teamSection {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.teamGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.teamCard {
+  padding: 1.5rem;
+  border-radius: var(--border-radius);
+  background: var(--bg-surface);
+  box-shadow: var(--shadow-sm);
+  display: grid;
+  gap: 1rem;
+}
+
+.teamCard img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: calc(var(--border-radius) - 2px);
+}
+
+.teamCard div {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.teamCard strong {
+  display: block;
+  margin-bottom: 0.4rem;
+}
+
+.teamCard p {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+.timelineSection {
+  background: var(--bg-surface);
+  padding: 2rem;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-sm);
+}
+
+.timeline {
+  margin: 1rem 0 0;
+  display: grid;
+  gap: 1rem;
+  padding-left: 1rem;
+}
+
+.timeline li {
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.timeline li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.7rem;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.timeline strong {
+  display: block;
+  margin-bottom: 0.35rem;
+}
+
+.timeline p {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 980px) {
+  .splitGrid,
+  .teamGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .splitGrid,
+  .teamGrid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,193 @@
+.heroContent {
+  max-width: 800px;
+  position: relative;
+  z-index: 2;
+}
+
+.heroLabel {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #60a5fa;
+  margin-bottom: 16px;
+}
+
+.heroTitle {
+  font-size: 52px;
+  font-weight: 800;
+  color: white;
+  line-height: 1.15;
+  letter-spacing: -0.5px;
+  margin-bottom: 24px;
+}
+
+.heroDescription {
+  font-size: 18px;
+  color: #cbd5e1;
+  line-height: 1.7;
+}
+
+.serviceIcon {
+  font-size: 40px;
+  margin-bottom: 16px;
+}
+
+.description {
+  color: #64748b;
+  margin: 12px 0;
+}
+
+.featuresList {
+  list-style: none;
+  padding: 0;
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.featuresList li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 14px;
+  color: #64748b;
+}
+
+.featuresList svg {
+  color: #10b981;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.processSection {
+  background: #f8fafc;
+}
+
+.processStep {
+  position: relative;
+  text-align: center;
+  padding: 32px 16px;
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  transition: all 0.3s ease;
+}
+
+.processStep:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+  border-color: #3b82f6;
+}
+
+.stepNumber {
+  width: 50px;
+  height: 50px;
+  background: #3b82f6;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 20px;
+  margin: 0 auto 16px;
+}
+
+.processStep h4 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 8px;
+}
+
+.processStep p {
+  font-size: 14px;
+  color: #64748b;
+  line-height: 1.6;
+}
+
+.stepArrow {
+  position: absolute;
+  right: -20px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 24px;
+  color: #3b82f6;
+  font-weight: 700;
+}
+
+@media (max-width: 1024px) {
+  .stepArrow {
+    display: none;
+  }
+}
+
+.benefitsSection {
+  background: white;
+}
+
+.benefitIcon {
+  font-size: 40px;
+  margin-bottom: 16px;
+}
+
+.ctaSection {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  color: white;
+}
+
+.ctaContent {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.ctaContent h2 {
+  font-size: 44px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #0f172a;
+}
+
+.ctaContent p {
+  font-size: 18px;
+  color: #0f172a;
+  margin-bottom: 32px;
+}
+
+.ctaButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 40px;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.ctaButton:hover {
+  background: #2563eb;
+  transform: translateX(4px);
+}
+
+@media (max-width: 768px) {
+  .heroTitle {
+    font-size: 36px;
+  }
+
+  .heroDescription {
+    font-size: 16px;
+  }
+
+  .ctaContent h2 {
+    font-size: 32px;
+  }
+}
